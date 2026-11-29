@@ -1,0 +1,154 @@
+{
+  "open_loop": {
+    "clean": {
+      "rules": {
+        "path_dist_mae_m": 0.0,
+        "blocked_f1": 1.0,
+        "blocked_accuracy": 1.0,
+        "nearest_dist_mae_m": 0.0,
+        "nearest_bearing_error_deg_median": 9.800873907597961e-07,
+        "gap_accuracy": 1.0
+      },
+      "learned": {
+        "path_dist_mae_m": 0.10081474163511955,
+        "blocked_f1": 0.9253935660506503,
+        "blocked_accuracy": 0.986375,
+        "nearest_dist_mae_m": 0.04363985943574632,
+        "nearest_bearing_error_deg_median": 5.481003948143998,
+        "gap_accuracy": 0.983
+      },
+      "n": 8000
+    },
+    "normal": {
+      "rules": {
+        "path_dist_mae_m": 0.007183093348518014,
+        "blocked_f1": 0.9803424223208624,
+        "blocked_accuracy": 0.996125,
+        "nearest_dist_mae_m": 0.01117776891309768,
+        "nearest_bearing_error_deg_median": 1.0000010018580727,
+        "gap_accuracy": 0.996875
+      },
+      "learned": {
+        "path_dist_mae_m": 0.0996430718367954,
+        "blocked_f1": 0.9320652173913043,
+        "blocked_accuracy": 0.9875,
+        "nearest_dist_mae_m": 0.04228397210514194,
+        "nearest_bearing_error_deg_median": 5.449062843627738,
+        "gap_accuracy": 0.984125
+      },
+      "n": 8000
+    },
+    "noisy": {
+      "rules": {
+        "path_dist_mae_m": 0.024947678077034654,
+        "blocked_f1": 0.9391727493917275,
+        "blocked_accuracy": 0.9875,
+        "nearest_dist_mae_m": 0.03961082340637222,
+        "nearest_bearing_error_deg_median": 2.000001283304124,
+        "gap_accuracy": 0.98675
+      },
+      "learned": {
+        "path_dist_mae_m": 0.09761197637229625,
+        "blocked_f1": 0.9429708222811671,
+        "blocked_accuracy": 0.98925,
+        "nearest_dist_mae_m": 0.03976784517477872,
+        "nearest_bearing_error_deg_median": 5.43291741724309,
+        "gap_accuracy": 0.986125
+      },
+      "n": 8000
+    },
+    "very noisy": {
+      "rules": {
+        "path_dist_mae_m": 0.05639797779521905,
+        "blocked_f1": 0.8670062252405206,
+        "blocked_accuracy": 0.970625,
+        "nearest_dist_mae_m": 0.08478662089662975,
+        "nearest_bearing_error_deg_median": 3.000006328240561,
+        "gap_accuracy": 0.9735
+      },
+      "learned": {
+        "path_dist_mae_m": 0.09812656768124006,
+        "blocked_f1": 0.93173198482933,
+        "blocked_accuracy": 0.9865,
+        "nearest_dist_mae_m": 0.0435364876345256,
+        "nearest_bearing_error_deg_median": 5.560261288355944,
+        "gap_accuracy": 0.984625
+      },
+      "n": 8000
+    }
+  },
+  "closed_loop": {
+    "clean": {
+      "rules": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 14.914999999999775,
+        "mean_path_m": 3.7749202867843956,
+        "mean_min_clearance_m": 0.32350866934522465,
+        "n": 100
+      },
+      "learned": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 14.50199999999978,
+        "mean_path_m": 3.6607342930482627,
+        "mean_min_clearance_m": 0.2872401083547666,
+        "n": 100
+      }
+    },
+    "normal": {
+      "rules": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 15.114999999999768,
+        "mean_path_m": 3.837050706644538,
+        "mean_min_clearance_m": 0.32616103015306697,
+        "n": 100
+      },
+      "learned": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 14.51299999999978,
+        "mean_path_m": 3.665465230470562,
+        "mean_min_clearance_m": 0.2892374215063184,
+        "n": 100
+      }
+    },
+    "noisy": {
+      "rules": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 15.06499999999977,
+        "mean_path_m": 3.824860939690493,
+        "mean_min_clearance_m": 0.33710007844273393,
+        "n": 100
+      },
+      "learned": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 14.638999999999776,
+        "mean_path_m": 3.701110936485628,
+        "mean_min_clearance_m": 0.29713086087075824,
+        "n": 100
+      }
+    },
+    "very noisy": {
+      "rules": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 15.69199999999977,
+        "mean_path_m": 4.021734097407784,
+        "mean_min_clearance_m": 0.35083186247480536,
+        "n": 100
+      },
+      "learned": {
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "mean_time_s": 14.869999999999772,
+        "mean_path_m": 3.7727515116986763,
+        "mean_min_clearance_m": 0.3064258029207429,
+        "n": 100
+      }
+    }
+  }
+}
